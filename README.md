@@ -21,7 +21,7 @@
   <img src="./assets/american-psycho-mood.png" width="100%" alt="Original red-lit corporate noir visual inspired by American Psycho's polished, unsettling corporate atmosphere" />
 </div>
 
-*American Psycho (2000) — visual inspiration: immaculate corporate minimalism, sharp red-black contrast, glass-and-steel city nights.*
+
 
 I'm an **AI & Machine Learning Engineering graduate** focused on building practical software with Python, machine learning, and Generative AI. I enjoy understanding systems end-to-end: from the problem and data to implementation, evaluation, and deployment.
 
@@ -53,14 +53,14 @@ I'm an **AI & Machine Learning Engineering graduate** focused on building practi
 
 ---
 
-## 03 / NIGHT DRIVE
+
 ### Build quietly. Move with intent.
 
 <div align="center">
   <img src="./assets/drive-2011-mood.png" width="100%" alt="Original neon night-drive visual inspired by Drive (2011)" />
 </div>
 
-*Drive (2011) — visual inspiration: nocturnal Los Angeles, wet asphalt, magenta and cyan neon, restrained composition.*
+
 
 ### Selected builds
 
@@ -80,8 +80,6 @@ I'm an **AI & Machine Learning Engineering graduate** focused on building practi
 <div align="center">
   <img src="./assets/roadhouse-2024-mood.png" width="100%" alt="Original tropical fight-gym and roadhouse visual inspired by Road House (2024)" />
 </div>
-
-*Road House (2024) — visual inspiration: Florida Keys atmosphere, tropical nights, fight-gym grit, warm amber light, and controlled intensity.*
 
 | Experience | What I worked on |
 |---|---|
